@@ -1,16 +1,10 @@
 // ── GUEST NAME FROM URL ──
-const WHATSAPP_NUMBER = "573014067147";
+const WHATSAPP_NUMBER = "573133904893";
 
 // ── AVISO MODAL (solo adultos / invitación exclusiva) ──
 let avisoEntradaMostrado = false; // controla disparo por botón "Ver Invitación" o scroll a #mensaje
 let avisoRSVPMostrado = false; // controla disparo al confirmar asistencia con "Sí"
 let avisoScrollTarget = null;
-
-function openAviso(scrollTargetSelector) {
-  avisoScrollTarget = scrollTargetSelector || null;
-  document.getElementById("aviso-modal").classList.add("open");
-  document.body.style.overflow = "hidden";
-}
 
 function closeAviso() {
   document.getElementById("aviso-modal").classList.remove("open");
@@ -22,16 +16,6 @@ function closeAviso() {
   }
 }
 
-function handleVerInvitacion(e) {
-  e.preventDefault();
-  if (!avisoEntradaMostrado) {
-    avisoEntradaMostrado = true;
-    openAviso("#mensaje");
-  } else {
-    document.querySelector("#mensaje").scrollIntoView({ behavior: "smooth" });
-  }
-  return false;
-}
 
 const params = new URLSearchParams(window.location.search);
 const invitado =
@@ -60,7 +44,7 @@ if (invitado) {
 
 // ── COUNTDOWN ──
 function updateCountdown() {
-  const wedding = new Date("2026-10-04T16:00:00");
+  const wedding = new Date("2027-02-27T16:30:00");
   const now = new Date();
   const diff = wedding - now;
 
@@ -118,7 +102,6 @@ if (mensajeSection) {
       entries.forEach((e) => {
         if (e.isIntersecting && !avisoEntradaMostrado) {
           avisoEntradaMostrado = true;
-          openAviso(null);
           avisoScrollObserver.unobserve(e.target);
         }
       });
@@ -137,11 +120,6 @@ function selectAsistencia(val) {
   document.getElementById("opt-no").classList.toggle("active", val === "no");
   document.getElementById("group-acomp").style.display =
     val === "si" ? "flex" : "none";
-
-  if (val === "si" && !avisoRSVPMostrado) {
-    avisoRSVPMostrado = true;
-    openAviso(null);
-  }
 }
 
 function submitRSVP(e) {
@@ -200,40 +178,40 @@ function submitRSVP(e) {
 }
 
 // ── MUSIC ──
-let playing = false;
-function toggleMusic() {
-  const audio = document.getElementById("bg-music");
-  const btn = document.getElementById("music-btn");
-  if (playing) {
-    audio.pause();
-    btn.textContent = "🎵";
-    playing = false;
-  } else {
-    audio.play().catch(() => { });
-    btn.textContent = "⏸";
-    playing = true;
-  }
-}
+// let playing = false;
+// function toggleMusic() {
+//   const audio = document.getElementById("bg-music");
+//   const btn = document.getElementById("music-btn");
+//   if (playing) {
+//     audio.pause();
+//     btn.textContent = "🎵";
+//     playing = false;
+//   } else {
+//     audio.play().catch(() => { });
+//     btn.textContent = "⏸";
+//     playing = true;
+//   }
+// }
 
-let musicStarted = false;
+// let musicStarted = false;
 
-function startMusicOnce() {
-  if (musicStarted) return;
+// function startMusicOnce() {
+//   if (musicStarted) return;
 
-  const audio = document.getElementById("bg-music");
+//   const audio = document.getElementById("bg-music");
 
-  audio
-    .play()
-    .then(() => {
-      playing = true;
-      musicStarted = true;
-      document.getElementById("music-btn").textContent = "⏸";
-    })
-    .catch(console.error);
-}
+//   audio
+//     .play()
+//     .then(() => {
+//       playing = true;
+//       musicStarted = true;
+//       document.getElementById("music-btn").textContent = "⏸";
+//     })
+//     .catch(console.error);
+// }
 
-document.addEventListener("click", startMusicOnce, { once: true });
-document.addEventListener("touchstart", startMusicOnce, { once: true });
+// document.addEventListener("click", startMusicOnce, { once: true });
+// document.addEventListener("touchstart", startMusicOnce, { once: true });
 
 // ── LIGHTBOX ──
 const photoSrc = {
@@ -358,9 +336,9 @@ function addToCalendar() {
 
     window.open(
       'https://calendar.google.com/calendar/render?action=TEMPLATE'
-      + '&text=Boda+Natalia+y+Pablo'
-      + '&dates=20261004T220000Z/20261005T030000Z'
-      + '&details=Boda+de+Natalia+y+Pablo'
+      + '&text=Boda+Carolina+Sotelo+y+David+Serrato'
+      + '&dates=20270227T213000Z/20270228T030000Z'
+      + '&details=Boda+de+Carolina+y+David'
       + '&location=Casa+Borinquen,+Sector+Piedragrande,+Cali,+Valle+del+Cauca,+Colombia',
       '_blank'
     );

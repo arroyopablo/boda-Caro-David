@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Natalia & Pablo — Nos Casamos</title>
+  <title>Carolina & David — Nos Casamos</title>
   <link
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap"
     rel="stylesheet">
@@ -14,10 +14,10 @@
 <body>
 
   <!-- MUSIC -->
-  <audio id="bg-music" loop preload="auto">
+  <!-- <audio id="bg-music" loop preload="auto">
     <source src="Dúo Zimrah - Compañero De Viaje.mp3" type="audio/mpeg">
   </audio>
-  <button id="music-btn" title="Música" onclick="toggleMusic()">🎵</button>
+  <button id="music-btn" title="Música" onclick="toggleMusic()">🎵</button> -->
 
   <!-- PETALS CANVAS -->
   <canvas id="petals-canvas"></canvas>
@@ -26,30 +26,6 @@
   <div id="lightbox" onclick="closeLightbox()">
     <button class="lb-close" onclick="closeLightbox()">✕</button>
     <img id="lb-img" src="" alt="Foto preboda">
-  </div>
-
-  <!-- AVISO IMPORTANTE -->
-  <div id="aviso-modal" class="aviso-overlay">
-    <div class="aviso-card">
-      <svg class="aviso-icon-svg" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="30" cy="30" r="18" fill="none" stroke="#C8A96B" stroke-width="1.2" opacity="0.8" />
-        <path d="M30,18 L33,27 L42,27 L34.5,32.5 L37.5,41.5 L30,36 L22.5,41.5 L25.5,32.5 L18,27 L27,27 Z" fill="#C8A96B"
-          opacity="0.85" />
-      </svg>
-      <p class="aviso-title">Un aviso especial</p>
-      <div class="gold-line" style="margin:0 auto 22px"></div>
-      <p class="aviso-text">
-        Nuestra boda es uno de los d&iacute;as m&aacute;s importantes de nuestra vida y queremos celebrarlo junto a las
-        personas que ocupan un lugar especial en nuestro coraz&oacute;n. Por eso, esta invitaci&oacute;n est&aacute;
-        destinada exclusivamente a las personas aqu&iacute; indicadas. Nos llena de alegr&iacute;a poder compartir este
-        momento con ustedes.
-        <br><br>
-        Aunque los m&aacute;s peque&ntilde;os ocupan un lugar especial en nuestros corazones, hemos decidido que nuestra
-        boda sea una celebraci&oacute;n solo para adultos. Agradecemos su comprensi&oacute;n y esperamos celebrar juntos
-        este d&iacute;a tan especial.
-      </p>
-      <button class="aviso-btn" onclick="closeAviso()">Entendido</button>
-    </div>
   </div>
 
   <!-- ══════════ HERO ══════════ -->
@@ -77,15 +53,15 @@
     </div>
 
     <div class="hero-content">
-      <p class="hero-eyebrow">Únete a nuestra celebración</p>
-      <h1 class="hero-names">Natalia & Pablo</h1>
+      <p class="hero-eyebrow">Te invitamos a nuestra boda</p>
+      <h1 class="hero-names">Carolina & David</h1>
       <p class="hero-tagline">Nos Casamos</p>
       <div class="hero-divider">
         <span></span>
         <div class="diamond"></div>
         <span></span>
       </div>
-      <p class="hero-date">04 · Octubre · 2026</p>
+      <p class="hero-date">27 · Febrero · 2027</p>
       <a href="#mensaje" class="btn-primary">Ver Invitación</a>
     </div>
 
@@ -103,10 +79,9 @@
       <p class="message-dear" id="guest-dear">Querido Invitado</p>
       <br>
       <p class="message-body" id="guest-message">
-        Con mucha alegría queremos invitarte a celebrar<br>
-        el inicio de nuestra nueva historia juntos.<br><br>
-        Tu presencia hará este día aún más especial<br>
-        y lleno de amor.
+        Gracias a la vida por cruzar nuestros caminos, a partir de este momento, escribiremos una nueva historia juntos,
+        con el lejano y vasto horizonte como única meta, con la gracia de Dios, compartiremos nuestras vidas para
+        siempre.
       </p>
     </div>
   </div>
@@ -137,7 +112,7 @@
   </div>
 
   <!-- ══════════ GALERÍA PREBODA ══════════ -->
-  <section id="galeria">
+  <!-- <section id="galeria">
     <div class="reveal" style="text-align:center">
       <p class="section-label">Nuestra historia en imágenes</p>
       <h2 class="section-title">Momentos que atesoramos</h2>
@@ -146,49 +121,49 @@
     </div>
 
     <div class="masonry reveal">
-      <!-- Foto 1 ✅ -->
+      <!-Foto 1 ✅ ->
       <div class="masonry-item" onclick="openLightbox('foto1')">
-        <img src="img/Preboda Pablo & Natalia-8.jpg" alt="Natalia y Pablo"
+        <img src="img/Preboda David & Carolina-8.jpg" alt="Carolina y David"
           style="width:100%;display:block;border-radius:3px;">
 
       </div>
 
-      <!-- Foto 2 → reemplaza: TU_FOTO_2.jpg -->
+      <!- Foto 2 → reemplaza: TU_FOTO_2.jpg ->
       <div class="masonry-item" onclick="openLightbox('foto2')">
-        <img src="img/Preboda Pablo & Natalia-18.jpg" alt="Natalia y Pablo"
+        <img src="img/Preboda David & Carolina-18.jpg" alt="Carolina y David"
           style="width:100%;display:block;border-radius:3px;">
 
       </div>
 
-      <!-- Foto 3 → reemplaza: TU_FOTO_3.jpg -->
+      <!- Foto 3 → reemplaza: TU_FOTO_3.jpg ->
       <div class="masonry-item" onclick="openLightbox('foto3')">
-        <img src="img/Preboda Pablo & Natalia-20.jpg" alt="Natalia y Pablo"
+        <img src="img/Preboda David & Carolina-20.jpg" alt="Carolina y David"
           style="width:100%;display:block;border-radius:3px;">
 
       </div>
 
-      <!-- Foto 4 → reemplaza: TU_FOTO_4.jpg -->
+      <!- Foto 4 → reemplaza: TU_FOTO_4.jpg ->
       <div class="masonry-item" onclick="openLightbox('foto4')">
-        <img src="img/7857d9a8-fd60-4b42-954f-406a7e2a0b30.jpg" alt="Natalia y Pablo"
+        <img src="img/7857d9a8-fd60-4b42-954f-406a7e2a0b30.jpg" alt="Carolina y David"
           style="width:100%;display:block;border-radius:3px;">
 
       </div>
 
-      <!-- Foto 5 → reemplaza: TU_FOTO_5.jpg -->
+      <!- Foto 5 → reemplaza: TU_FOTO_5.jpg ->
       <div class="masonry-item" onclick="openLightbox('foto5')">
-        <img src="img/60613a1c-09aa-47ad-a5d3-3cb8087cda33.jpg" alt="Natalia y Pablo"
+        <img src="img/60613a1c-09aa-47ad-a5d3-3cb8087cda33.jpg" alt="Carolina y David"
           style="width:100%;display:block;border-radius:3px;">
 
       </div>
 
-      <!-- Foto 5 → reemplaza: TU_FOTO_5.jpg -->
+      <!- Foto 5 → reemplaza: TU_FOTO_5.jpg ->
       <div class="masonry-item" onclick="openLightbox('foto6')">
-        <img src="img/Preboda Pablo & Natalia-10.jpg" alt="Natalia y Pablo"
+        <img src="img/Preboda David & Carolina-10.jpg" alt="Carolina y David"
           style="width:100%;display:block;border-radius:3px;">
 
       </div>
 
-  </section>
+  </section> -->
 
   <!-- ══════════ HISTORIA ══════════ -->
   <section id="historia" style="text-align:center;max-width:720px">
@@ -200,13 +175,13 @@
       </p>
       <div class="gold-line" style="margin-top:36px"></div>
       <p style="font-family:'Great Vibes',cursive;font-size:2rem;color:var(--rose-dark);margin-top:20px">
-        — Natalia & Pablo
+        — Carolina & David
       </p>
     </div>
   </section>
 
   <!-- ══════════ VERSÍCULOS DEDICADOS ══════════ -->
-  <section id="versiculos">
+  <!-- <section id="versiculos">
     <div class="reveal" style="text-align:center">
       <p class="section-label">Palabras de nuestro corazón</p>
       <h2 class="section-title">Versículos dedicados</h2>
@@ -216,7 +191,7 @@
     <div class="versiculos-grid reveal">
 
       <div class="versiculo-card">
-        <p class="versiculo-title">De Pablo para Natalia</p>
+        <p class="versiculo-title">De David para Carolina</p>
 
         <p class="versiculo-text">
           «Ponme como un sello sobre tu corazón, como una marca sobre tu brazo;
@@ -227,7 +202,7 @@
       </div>
 
       <div class="versiculo-card">
-        <p class="versiculo-title">De Natalia para Pablo</p>
+        <p class="versiculo-title">De Carolina para David</p>
 
         <p class="versiculo-text">
           «Mi amado es mío, y yo soy suya; él apacienta entre lirios».
@@ -237,7 +212,7 @@
       </div>
 
     </div>
-  </section>
+  </section> -->
 
   <!-- ══════════ EVENTO ══════════ -->
   <div id="evento">
@@ -253,7 +228,7 @@
         <div class="evento-card">
           <img src="img/icon/Fecha.png" alt="Fecha" class="evento-icon">
           <p class="evento-card-label">Fecha<br><br></p>
-          <p class="evento-card-value">04 de Octubre<br>de 2026</p>
+          <p class="evento-card-value">27 de Febrero<br>de 2027</p>
           <a href="#" onclick="addToCalendar(); return false;" class="btn-gadget">
             📆 Agregar al calendario
           </a>
@@ -272,7 +247,7 @@
         <div class="evento-card" id="dresscodeCard">
           <img src="img/icon/Dresscode_.png" alt="Vestimenta" class="evento-icon">
           <p class="evento-card-label">Código de<br>vestimenta</p>
-          <p class="evento-card-value">Semi-formal<br>Boda estilo jardín</p>
+          <p class="evento-card-value">Semi-formal</p>
           <p class="btn-gadget">👗 Ver ejemplos</p>
         </div>
         <div class="evento-card">
@@ -280,8 +255,7 @@
           <p class="evento-card-label">Colores<br>reservados</p>
           <p class="evento-card-value">
             <span class="color-chip blanco"></span>Blanco<br>
-            <span class="color-chip salvia"></span>Verde salvia<br>
-            <span class="color-chip azul-marino"></span>Azul marino<br>
+            <span class="color-chip negro"></span>Negro<br>
           </p>
           <br>
           <p class="nota">*Colores reservados para los novios y el cortejo.</p>
@@ -290,7 +264,8 @@
           <img src="img/icon/Regalo.png" alt="Hora" class="evento-icon">
           <p class="evento-card-label">Obsequios<br><br></p>
           <p class="evento-card-value">Lluvia de sobres o regalos</p>
-          <p class="nota">Si deseas hacernos un obsequio, puedes hacerlo de la manera con que te sientas más cómodo/a: lluvia de sobres o regalo.</p>
+          <p class="nota">Si deseas hacernos un obsequio, puedes hacerlo de la manera con que te sientas más cómodo/a:
+            lluvia de sobres o regalo.</p>
         </div>
       </div>
 
@@ -303,6 +278,7 @@
     <div class="rsvp-inner">
       <div class="reveal" style="text-align:center">
         <p class="section-label">Confirmación de asistencia</p>
+        <p>(Antes del 07 de Enero de 2027)</p>
         <h2 class="section-title">¿Nos acompañas?</h2>
         <div class="gold-line"></div>
 
@@ -315,10 +291,10 @@
 
   <!-- ══════════ FOOTER ══════════ -->
   <footer>
-    <div class="footer-names">Natalia & Pablo</div>
+    <div class="footer-names">Carolina & David</div>
     <p class="footer-tagline">Uno solo puede ser vencido, pero dos pueden resistir. ¡La cuerda de tres hilos no se
       rompe fácilmente!(Eclesiastés 4:12)</p>
-    <p class="footer-date">04 · Octubre · 2026</p>
+    <p class="footer-date">27 · Febrero · 2027</p>
   </footer>
 
   <!-- ══════════ MODAL GOOGLE FORM ══════════ -->
@@ -333,7 +309,7 @@
       </button>
 
       <iframe
-        src="https://docs.google.com/forms/d/e/1FAIpQLSc1K74hK5x0GsDvpNWBYKDW-VhoC7HBng4pb8JNSkoZ8XAMJg/viewform?embedded=true"
+        src="https://docs.google.com/forms/d/e/1FAIpQLScYZVwL-XNMdHJvkpGiFuIUPiWVqG8sBh_I0ZSOXS1cZQdV9Q/viewform?usp=publish-editor"
         loading="lazy">
       </iframe>
 
@@ -349,7 +325,7 @@
       <h2>Código de Vestimenta</h2>
 
       <p class="dresscode-description">
-        Semi-formal · Boda estilo jardín
+        Semi-formal · Boda estilo campestre
       </p>
 
       <div class="dresscode-gallery">
