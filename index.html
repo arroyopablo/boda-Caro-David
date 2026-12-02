@@ -1,118 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carolina & David — Nos Casamos</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Carolina & David — Nos Casamos</title>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-  <!-- MUSIC -->
-  <!-- <audio id="bg-music" loop preload="auto">
+  <body>
+    <!-- MUSIC -->
+    <!-- <audio id="bg-music" loop preload="auto">
     <source src="Dúo Zimrah - Compañero De Viaje.mp3" type="audio/mpeg">
   </audio>
   <button id="music-btn" title="Música" onclick="toggleMusic()">🎵</button> -->
 
-  <!-- PETALS CANVAS -->
-  <canvas id="petals-canvas"></canvas>
+    <!-- PETALS CANVAS -->
+    <canvas id="petals-canvas"></canvas>
 
-  <!-- LIGHTBOX -->
-  <div id="lightbox" onclick="closeLightbox()">
-    <button class="lb-close" onclick="closeLightbox()">✕</button>
-    <img id="lb-img" src="" alt="Foto preboda">
-  </div>
-
-  <!-- ══════════ HERO ══════════ -->
-  <div id="hero">
-    <div class="hero-bg"></div>
-
-    <div class="hero-ornament">
-      <svg viewBox="0 0 500 80" xmlns="http://www.w3.org/2000/svg">
-        <g stroke="#C8A96B" stroke-width="0.8" fill="none" opacity="0.7">
-          <path d="M50,40 Q100,10 150,40 Q200,70 250,40 Q300,10 350,40 Q400,70 450,40" />
-          <path d="M80,30 Q100,5 120,30" />
-          <path d="M380,30 Q400,5 420,30" />
-          <circle cx="250" cy="40" r="4" fill="#C8A96B" opacity="0.5" />
-          <circle cx="150" cy="40" r="3" fill="#C8A96B" opacity="0.3" />
-          <circle cx="350" cy="40" r="3" fill="#C8A96B" opacity="0.3" />
-          <line x1="0" y1="40" x2="80" y2="40" stroke-dasharray="3,6" />
-          <line x1="420" y1="40" x2="500" y2="40" stroke-dasharray="3,6" />
-          <!-- Leaf motifs -->
-          <path d="M100,20 Q105,10 115,12 Q105,18 100,20Z" fill="#8A9A5B" opacity="0.4" />
-          <path d="M140,55 Q145,65 155,63 Q145,57 140,55Z" fill="#8A9A5B" opacity="0.4" />
-          <path d="M345,55 Q350,65 360,63 Q350,57 345,55Z" fill="#8A9A5B" opacity="0.4" />
-          <path d="M385,20 Q390,10 400,12 Q390,18 385,20Z" fill="#8A9A5B" opacity="0.4" />
-        </g>
-      </svg>
+    <!-- LIGHTBOX -->
+    <div id="lightbox" onclick="closeLightbox()">
+      <button class="lb-close" onclick="closeLightbox()">✕</button>
+      <img id="lb-img" src="" alt="Foto preboda" />
     </div>
 
-    <div class="hero-content">
-      <p class="hero-eyebrow">Te invitamos a nuestra boda</p>
-      <h1 class="hero-names">Carolina & David</h1>
-      <p class="hero-tagline">Nos Casamos</p>
-      <div class="hero-divider">
-        <span></span>
-        <div class="diamond"></div>
-        <span></span>
+    <!-- ══════════ HERO ══════════ -->
+    <div id="hero">
+      <div class="hero-bg"></div>
+
+      <div class="hero-ornament">
+        <svg viewBox="0 0 500 80" xmlns="http://www.w3.org/2000/svg">
+          <g stroke="#C8A96B" stroke-width="0.8" fill="none" opacity="0.7">
+            <path
+              d="M50,40 Q100,10 150,40 Q200,70 250,40 Q300,10 350,40 Q400,70 450,40"
+            />
+            <path d="M80,30 Q100,5 120,30" />
+            <path d="M380,30 Q400,5 420,30" />
+            <circle cx="250" cy="40" r="4" fill="#C8A96B" opacity="0.5" />
+            <circle cx="150" cy="40" r="3" fill="#C8A96B" opacity="0.3" />
+            <circle cx="350" cy="40" r="3" fill="#C8A96B" opacity="0.3" />
+            <line x1="0" y1="40" x2="80" y2="40" stroke-dasharray="3,6" />
+            <line x1="420" y1="40" x2="500" y2="40" stroke-dasharray="3,6" />
+            <!-- Leaf motifs -->
+            <path
+              d="M100,20 Q105,10 115,12 Q105,18 100,20Z"
+              fill="#8A9A5B"
+              opacity="0.4"
+            />
+            <path
+              d="M140,55 Q145,65 155,63 Q145,57 140,55Z"
+              fill="#8A9A5B"
+              opacity="0.4"
+            />
+            <path
+              d="M345,55 Q350,65 360,63 Q350,57 345,55Z"
+              fill="#8A9A5B"
+              opacity="0.4"
+            />
+            <path
+              d="M385,20 Q390,10 400,12 Q390,18 385,20Z"
+              fill="#8A9A5B"
+              opacity="0.4"
+            />
+          </g>
+        </svg>
       </div>
-      <p class="hero-date">27 · Febrero · 2027</p>
-      <a href="#mensaje" class="btn-primary">Ver Invitación</a>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">Te invitamos a nuestra boda</p>
+        <h1 class="hero-names">Carolina & David</h1>
+        <p class="hero-tagline">Nos Casamos</p>
+        <div class="hero-divider">
+          <span></span>
+          <div class="diamond"></div>
+          <span></span>
+        </div>
+        <p class="hero-date">27 · Febrero · 2027</p>
+        <a href="#mensaje" class="btn-primary">Ver Invitación</a>
+      </div>
+
+      <div class="scroll-hint">
+        <span>Scroll</span>
+        <div class="arrow"></div>
+      </div>
     </div>
 
-    <div class="scroll-hint">
-      <span>Scroll</span>
-      <div class="arrow"></div>
+    <!-- ══════════ MENSAJE PERSONALIZADO ══════════ -->
+    <div id="mensaje">
+      <div class="message-card reveal">
+        <p class="section-label">Tu invitación personal</p>
+        <div class="gold-line"></div>
+        <p class="message-body" id="guest-message">
+          Gracias a la vida por cruzar nuestros caminos, a partir de este
+          momento, escribiremos una nueva historia juntos, con el lejano y vasto
+          horizonte como única meta, con la gracia de Dios, compartiremos
+          nuestras vidas para siempre.
+        </p>
+      </div>
     </div>
-  </div>
 
-  <!-- ══════════ MENSAJE PERSONALIZADO ══════════ -->
-  <div id="mensaje">
-    <div class="message-card reveal">
-      <p class="section-label">Tu invitación personal</p>
+    <!-- ══════════ CUENTA REGRESIVA ══════════ -->
+    <div id="countdown-section">
+      <p class="section-label">Tiempo para la boda</p>
+      <h2 class="section-title">Faltan...</h2>
       <div class="gold-line"></div>
-      <p class="message-dear" id="guest-dear">Querido Invitado</p>
-      <br>
-      <p class="message-body" id="guest-message">
-        Gracias a la vida por cruzar nuestros caminos, a partir de este momento, escribiremos una nueva historia juntos,
-        con el lejano y vasto horizonte como única meta, con la gracia de Dios, compartiremos nuestras vidas para
-        siempre.
-      </p>
-    </div>
-  </div>
-
-  <!-- ══════════ CUENTA REGRESIVA ══════════ -->
-  <div id="countdown-section">
-    <p class="section-label">Tiempo para la boda</p>
-    <h2 class="section-title">Faltan...</h2>
-    <div class="gold-line"></div>
-    <div class="countdown-grid">
-      <div class="countdown-card">
-        <span class="countdown-num" id="cd-dias">--</span>
-        <span class="countdown-label">Días</span>
-      </div>
-      <div class="countdown-card">
-        <span class="countdown-num" id="cd-horas">--</span>
-        <span class="countdown-label">Horas</span>
-      </div>
-      <div class="countdown-card">
-        <span class="countdown-num" id="cd-mins">--</span>
-        <span class="countdown-label">Minutos</span>
-      </div>
-      <div class="countdown-card">
-        <span class="countdown-num" id="cd-segs">--</span>
-        <span class="countdown-label">Segundos</span>
+      <div class="countdown-grid">
+        <div class="countdown-card">
+          <span class="countdown-num" id="cd-dias">--</span>
+          <span class="countdown-label">Días</span>
+        </div>
+        <div class="countdown-card">
+          <span class="countdown-num" id="cd-horas">--</span>
+          <span class="countdown-label">Horas</span>
+        </div>
+        <div class="countdown-card">
+          <span class="countdown-num" id="cd-mins">--</span>
+          <span class="countdown-label">Minutos</span>
+        </div>
+        <div class="countdown-card">
+          <span class="countdown-num" id="cd-segs">--</span>
+          <span class="countdown-label">Segundos</span>
+        </div>
       </div>
     </div>
-  </div>
 
-  <!-- ══════════ GALERÍA PREBODA ══════════ -->
-  <!-- <section id="galeria">
+    <!-- ══════════ GALERÍA PREBODA ══════════ -->
+    <!-- <section id="galeria">
     <div class="reveal" style="text-align:center">
       <p class="section-label">Nuestra historia en imágenes</p>
       <h2 class="section-title">Momentos que atesoramos</h2>
@@ -165,8 +181,8 @@
 
   </section> -->
 
-  <!-- ══════════ HISTORIA ══════════ -->
-  <section id="historia" style="text-align:center;max-width:720px">
+    <!-- ══════════ HISTORIA ══════════ poner aquí el nombre del invitado y el número de invitados-->
+    <!-- <section id="historia" style="text-align:center;max-width:720px">
     <div class="reveal">
       <span class="quote-mark">"</span>
       <p class="quote-text">
@@ -178,10 +194,10 @@
         — Carolina & David
       </p>
     </div>
-  </section>
+  </section> -->
 
-  <!-- ══════════ VERSÍCULOS DEDICADOS ══════════ -->
-  <!-- <section id="versiculos">
+    <!-- ══════════ VERSÍCULOS DEDICADOS ══════════ -->
+    <!-- <section id="versiculos">
     <div class="reveal" style="text-align:center">
       <p class="section-label">Palabras de nuestro corazón</p>
       <h2 class="section-title">Versículos dedicados</h2>
@@ -214,130 +230,134 @@
     </div>
   </section> -->
 
-  <!-- ══════════ EVENTO ══════════ -->
-  <div id="evento">
-    <div class="evento-inner">
-      <div class="reveal" style="text-align:center">
-        <p class="section-label">Detalles del evento</p>
-        <h2 class="section-title">La celebración</h2>
-        <div class="gold-line"></div>
-        <p class="section-subtitle">Nos encantaría que nos acompañes en este día tan especial</p>
-      </div>
+    <!-- ══════════ EVENTO ══════════ -->
+    <div id="evento">
+      <div class="evento-inner">
+        <div class="reveal" style="text-align: center">
+          <p class="section-label">Detalles del evento</p>
+          <h2 class="section-title">La celebración</h2>
+        </div>
 
-      <div class="evento-cards reveal">
-        <div class="evento-card">
-          <img src="img/icon/Fecha.png" alt="Fecha" class="evento-icon">
-          <p class="evento-card-label">Fecha<br><br></p>
-          <p class="evento-card-value">27 de Febrero<br>de 2027</p>
-          <a href="#" onclick="addToCalendar(); return false;" class="btn-gadget">
-            📆 Agregar al calendario
-          </a>
+        <div class="evento-cards reveal">
+          <div class="evento-card">
+            <img src="img/icon/Fecha.png" alt="Fecha" class="evento-icon" />
+            <p class="evento-card-label">Fecha<br /><br /></p>
+            <p class="evento-card-value">27 de Febrero<br />de 2027</p>
+            <a
+              href="#"
+              onclick="
+                addToCalendar();
+                return false;
+              "
+              class="btn-gadget"
+            >
+              📆 Agregar al calendario
+            </a>
+          </div>
+          <div class="evento-card">
+            <img src="img/icon/Hora.png" alt="Hora" class="evento-icon" />
+            <p class="evento-card-label">Hora<br /><br /></p>
+            <p class="evento-card-value">4:30 PM<br />Ceremonia Civil</p>
+          </div>
+          <div
+            class="evento-card"
+            onclick="
+              window.open('https://maps.app.goo.gl/97vUHoGqL7V5yw5o6', '_blank')
+            "
+          >
+            <img src="img/icon/Lugar_.png" alt="Lugar" class="evento-icon" />
+            <p class="evento-card-label">Lugar <br /><br /></p>
+            <p class="evento-card-value">Casa<br />Borinquen</p>
+            <p class="btn-gadget">📍Ver en Google Maps</p>
+          </div>
+          <div class="evento-card" id="dresscodeCard">
+            <img
+              src="img/icon/Dresscode_.png"
+              alt="Vestimenta"
+              class="evento-icon"
+            />
+            <p class="evento-card-label">Código de<br />vestimenta</p>
+            <p class="evento-card-value">Semi-formal</p>
+            <p class="evento-card-value">Evento campestre</p>
+          </div>
+          <div class="evento-card">
+            <img src="img/icon/Colores.png" alt="Colores" class="evento-icon" />
+            <p class="evento-card-label">Colores<br />reservados</p>
+            <p class="evento-card-value">
+              <span class="color-chip blanco"></span>Blanco<br />
+              <span class="color-chip negro"></span>Negro<br />
+            </p>
+            <br />
+            <p class="nota">Colores reservados para los novios y el cortejo.</p>
+          </div>
+          <div class="evento-card">
+            <img src="img/icon/Regalo.png" alt="Hora" class="evento-icon" />
+            <p class="evento-card-label">Obsequios<br /><br /></p>
+            <p class="evento-card-value">Lluvia de sobres o regalos</p>
+            <p class="nota">
+              Compartir contigo este día tan especial es nuestro mayor regalo,
+              sin embargo, si deseas tener un detalle con nosotros, puedes
+              hacerlo mediante lluvia de sobres o un obsequio de tu elección.
+            </p>
+          </div>
         </div>
-        <div class="evento-card">
-          <img src="img/icon/Hora.png" alt="Hora" class="evento-icon">
-          <p class="evento-card-label">Hora<br><br></p>
-          <p class="evento-card-value">4:30 PM<br>Ceremonia</p>
-        </div>
-        <div class="evento-card" onclick="window.open('https://maps.app.goo.gl/97vUHoGqL7V5yw5o6', '_blank')">
-          <img src="img/icon/Lugar_.png" alt="Lugar" class="evento-icon">
-          <p class="evento-card-label">Lugar <br><br></p>
-          <p class="evento-card-value">Casa<br>Borinquen</p>
-          <p class="btn-gadget">📍Ver en Google Maps</p>
-        </div>
-        <div class="evento-card" id="dresscodeCard">
-          <img src="img/icon/Dresscode_.png" alt="Vestimenta" class="evento-icon">
-          <p class="evento-card-label">Código de<br>vestimenta</p>
-          <p class="evento-card-value">Semi-formal</p>
-          <p class="btn-gadget">👗 Ver ejemplos</p>
-        </div>
-        <div class="evento-card">
-          <img src="img/icon/Colores.png" alt="Colores" class="evento-icon">
-          <p class="evento-card-label">Colores<br>reservados</p>
+      </div>
+    </div>
+
+    <!-- ══════════ RSVP ══════════ -->
+    <div id="rsvp">
+      <div class="rsvp-inner">
+        <div class="reveal" style="text-align: center">
+          <p class="section-label">Confirmación de asistencia</p>
+          <h2 class="section-title">¿Nos acompañas?</h2>
+          <div class="gold-line"></div>
+
+          <button class="btn-submit" onclick="openRSVPModal()">
+            Confirmar asistencia →
+          </button>
+
+          <br /><br />
           <p class="evento-card-value">
-            <span class="color-chip blanco"></span>Blanco<br>
-            <span class="color-chip negro"></span>Negro<br>
+            ¡Nos encantaría contar contigo en nuestra boda¡ Por favor,
+            confírmanos tu asistencia antes del 7 de enero de 2027. De no
+            recibir respuesta dentro de este plazo, entenderemos que no podrás
+            acompañarnos en este día tan especial.
           </p>
-          <br>
-          <p class="nota">*Colores reservados para los novios y el cortejo.</p>
-        </div>
-        <div class="evento-card">
-          <img src="img/icon/Regalo.png" alt="Hora" class="evento-icon">
-          <p class="evento-card-label">Obsequios<br><br></p>
-          <p class="evento-card-value">Lluvia de sobres o regalos</p>
-          <p class="nota">Si deseas hacernos un obsequio, puedes hacerlo de la manera con que te sientas más cómodo/a:
-            lluvia de sobres o regalo.</p>
         </div>
       </div>
-
-
     </div>
-  </div>
 
-  <!-- ══════════ RSVP ══════════ -->
-  <div id="rsvp">
-    <div class="rsvp-inner">
-      <div class="reveal" style="text-align:center">
-        <p class="section-label">Confirmación de asistencia</p>
-        <p>(Antes del 07 de Enero de 2027)</p>
-        <h2 class="section-title">¿Nos acompañas?</h2>
-        <div class="gold-line"></div>
-
-        <button class="btn-submit" onclick="openRSVPModal()">
-          Confirmar asistencia →
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- ══════════ FOOTER ══════════ -->
-  <footer>
-    <div class="footer-names">Carolina & David</div>
-    <p class="footer-tagline">Uno solo puede ser vencido, pero dos pueden resistir. ¡La cuerda de tres hilos no se
-      rompe fácilmente!(Eclesiastés 4:12)</p>
-    <p class="footer-date">27 · Febrero · 2027</p>
-  </footer>
-
-  <!-- ══════════ MODAL GOOGLE FORM ══════════ -->
-  <div id="rsvp-modal" class="modal-overlay">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h3>🌿 Confirmación de asistencia</h3>
-      </div>
-
-      <button class="modal-close" onclick="closeRSVPModal()">
-        ✕
-      </button>
-
-      <iframe
-        src="https://docs.google.com/forms/d/e/1FAIpQLScYZVwL-XNMdHJvkpGiFuIUPiWVqG8sBh_I0ZSOXS1cZQdV9Q/viewform?usp=publish-editor"
-        loading="lazy">
-      </iframe>
-
-    </div>
-  </div>
-
-  <!-- ══════════ MODAL DRESSCODE ══════════ -->
-  <div id="dresscodeModal" class="dresscode-modal">
-    <div class="dresscode-content">
-
-      <button class="dresscode-close">&times;</button>
-
-      <h2>Código de Vestimenta</h2>
-
-      <p class="dresscode-description">
-        Semi-formal · Boda estilo campestre
+    <!-- ══════════ FOOTER ══════════ -->
+    <footer>
+      <div class="footer-names">Carolina & David</div>
+      <p class="footer-tagline">
+        Uno solo puede ser vencido, pero dos pueden resistir. ¡La cuerda de tres
+        hilos no se rompe fácilmente!(Eclesiastés 4:12)
       </p>
+      <p class="footer-date">27 · Febrero · 2027</p>
+    </footer>
 
-      <div class="dresscode-gallery">
+    <!-- ══════════ MODAL GOOGLE FORM ══════════ -->
+    <div id="rsvp-modal" class="modal-overlay">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3>🌿 Confirmación de asistencia</h3>
+        </div>
 
-        <img src="img/dresscode.png" alt="Vestimenta">
+        <button class="modal-close" onclick="closeRSVPModal()">✕</button>
 
+        <iframe
+          src="https://docs.google.com/forms/d/e/1FAIpQLScYZVwL-XNMdHJvkpGiFuIUPiWVqG8sBh_I0ZSOXS1cZQdV9Q/viewform?embedded=true"
+          width="640"
+          height="1045"
+          frameborder="0"
+          marginheight="0"
+          marginwidth="0"
+          >Cargando…
+        </iframe>
       </div>
-
     </div>
-  </div>
 
-  <script src="script.js"></script>
-</body>
-
+    <script src="script.js"></script>
+  </body>
 </html>
