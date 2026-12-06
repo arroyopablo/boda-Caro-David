@@ -18,28 +18,16 @@ function closeAviso() {
 
 
 const params = new URLSearchParams(window.location.search);
-const invitado =
-  params.get("invitado") || params.get("nombre") || params.get("guest") || "";
+const invitado = params.get("nombre") || "";
+const numero = params.get("numero") || "";
 
 if (invitado) {
   const cleanName = decodeURIComponent(invitado).trim();
-  // Detect gender for salutation
-  const femaleEndings = ["a", "ia", "ela", "ina", "ara", "alia"];
-  const isFemale = femaleEndings.some((e) =>
-    cleanName.toLowerCase().endsWith(e),
-  );
-  const salutation = isFemale ? "Querida" : "Querido";
+  const cleanNumero = decodeURIComponent(numero).trim();
 
-  document.getElementById("guest-dear").textContent =
-    `${salutation} ${cleanName}`;
-  document.getElementById("guest-message").innerHTML = `
-    Natalia y Pablo desean compartir contigo este día tan especial.<br><br>
-    Con mucha alegría queremos invitarte a celebrar<br>
-    el inicio de nuestra nueva historia juntos.<br><br>
-    Tu presencia hará este día aún más especial<br>
-    y lleno de amor.
-  `;
-  document.title = `Boda Natalia & Pablo — Invitación para ${cleanName}`;
+  document.getElementById("guest-name").textContent =`${cleanName},`;
+  document.getElementById("guest-count").innerHTML = `${cleanNumero}`;
+  document.title = `Boda Carolina & David — Invitación para ${cleanName}`;
 }
 
 // ── COUNTDOWN ──
@@ -151,10 +139,10 @@ function submitRSVP(e) {
   // ── Construir mensaje de WhatsApp ──
   let texto = `¡Hola! Soy *${nombre}* ${E_HERB}\n\n`;
   if (asistencia === "si") {
-    texto += `${E_CHECK} *Confirmo mi asistencia* a la boda de Natalia & Pablo.\n`;
+    texto += `${E_CHECK} *Confirmo mi asistencia* a la boda de Carolina & David.\n`;
     texto += `${E_PEOPLE} Acompañantes: ${acompanantes}\n`;
   } else {
-    texto += `${E_CROSS} Lamentablemente *no podré asistir* a la boda de Natalia & Pablo.\n`;
+    texto += `${E_CROSS} Lamentablemente *no podré asistir* a la boda de Carolina & David.\n`;
   }
   if (mensajeInvitado) {
     texto += `\n${E_CHAT} Mensaje: ${mensajeInvitado}`;
@@ -216,7 +204,7 @@ function submitRSVP(e) {
 // ── LIGHTBOX ──
 const photoSrc = {
   foto1: "img/77458a6b-f664-4470-b741-1483ad69df05.jpg",
-  foto2: "img/Preboda Pablo & Natalia-18.jpg",
+  foto2: "img/Preboda David & Carolina-18.jpg",
   foto3: "img/7857d9a8-fd60-4b42-954f-406a7e2a0b30.jpg",
   foto4: "img/60613a1c-09aa-47ad-a5d3-3cb8087cda33.jpg",
   foto5: "img/d63a3142-ec73-419f-96d5-ecb3cb92233f.jpg",
@@ -300,14 +288,14 @@ function downloadCalendarEvent() {
   const icsContent =
     `BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Natalia y Pablo//Boda//ES
+PRODID:-//Carolina y David//Boda//ES
 BEGIN:VEVENT
-UID:boda-natalia-pablo-20261004
-DTSTAMP:20260617T120000Z
-DTSTART:20261004T220000Z
-DTEND:20261005T030000Z
-SUMMARY:Boda Natalia y Pablo
-DESCRIPTION:Celebración de la boda de Natalia y Pablo
+UID:boda-carolina-david-20270227
+DTSTAMP:20270227T120000Z
+DTSTART:20270227T220000Z
+DTEND:20270228T030000Z
+SUMMARY:Boda Carolina y David
+DESCRIPTION:Celebración de la boda de Carolina y David
 LOCATION:Casa Borinquen, Sector Piedragrande, Cali, Valle del Cauca, Colombia
 END:VEVENT
 END:VCALENDAR`;
@@ -316,7 +304,7 @@ END:VCALENDAR`;
 
   const link = document.createElement("a");
   link.href = URL.createObjectURL(blob);
-  link.download = "Boda-Natalia-Pablo.ics";
+  link.download = "Boda-Carolina-David.ics";
 
   document.body.appendChild(link);
   link.click();

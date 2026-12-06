@@ -645,6 +645,13 @@ section {
   margin: 0 auto;
 }
 
+#guest-count {
+  font-size: 3.5rem;
+  border-style: solid;
+  padding-inline: 15px;
+  padding-bottom: 15px;
+}
+
 /* ── EVENTO ── */
 #evento {
   max-width: 100%;
@@ -1613,15 +1620,6 @@ section {
     rgba(240, 217, 159, 0.12),
     transparent 60%
   );
-}
-
-/* Historia */
-.quote-mark {
-  color: var(--gold);
-}
-
-.quote-text {
-  color: var(--text-mid);
 }
 
 /* Detalles del evento */
